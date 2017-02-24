@@ -20,3 +20,7 @@ The deferred strategy is a lock-based, exclusive write strategy that waits until
 
 The immediate strategy is not lock-based. It uses an optimistic approach where it simply will attempt to save a document and if that attempt is rejected by the backend (due to another, interleaved edit by another user), the strategy will fetch the latest version of the document and apply the change to that document and retry the save.  This strategy is more suitable for editors where there are only limited, structured ways that edits can be made.  For instance, imagine an editor that allows the end user to add or remove existing multiple choice questions to a question pool.  This pool editor really has two operations: add and remove. An optimistic locking strategy works here.  If user A attempts to add a question but user B interleaves with another edit the save made by user A will be rejected because the revision that it attempted its save against is no longer the current revision.  The strategy refetches the document and reapplies the save that user A was attempting and resubmits, effectively merging user A's and user B's changes.
 
+### Future work
+
+* Inclusion of undo / redo
+* Separation of lock strategy from the temporal semantics of the strategy. This may eventually be necessary if we build a concrete editor that needs lock-based, immediate saving. 
