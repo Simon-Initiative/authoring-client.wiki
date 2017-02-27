@@ -1,12 +1,22 @@
 # CouchDB Initialization
 
-This document describes the steps required to initialize a new CouchDB instance in preparation for course-editor development.
+This document describes two ways to initialize a new CouchDB instance in preparation for course-editor development. The first way simply involves unzipping a prebuilt data directory and using that state as a starting point. The second way is more flexible but does involve more steps.
 
 ## Prerequisites
 
 * Git clone the course-editor project.
 
-## Steps
+## First Way
+
+1. From within your `course-editor/couch` directory, unzip the contents of `data.zip` into `course-editor/couch/data`.
+
+2. Then run CouchDB and the front-end via:
+
+    ```
+    $ docker-compose up
+    ```
+
+## Second Way
 
 1. From within your `course-editor/couch` directory, run CouchDB inside a docker container:
 
