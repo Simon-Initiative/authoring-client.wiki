@@ -36,7 +36,8 @@ This document describes the steps required to initialize a new CouchDB instance 
 
 10. Finally at the root directory of the `course-editor`, run both CouchDB and the front end via:
 
-```
-$ docker-compose up --build
-```
+    ```
+    $ docker-compose up --build
+    ```
 
+You will now be in a state where you can freely start and stop services via `docker-compose up` and `docker-compose down` and the settings and data in the CouchDB will remain persisted. 
