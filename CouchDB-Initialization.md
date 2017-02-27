@@ -1,6 +1,6 @@
 # CouchDB Initialization
 
-This document describes two ways to initialize a new CouchDB instance in preparation for course-editor development. The first way simply involves unzipping a prebuilt data directory and using that state as a starting point. The second way is more flexible but does involve more steps.
+This document describes two ways to initialize a new CouchDB instance in preparation for course-editor development. The first way simply involves unzipping a prebuilt data directory and using that state as a starting point. This will provide the developer with an initialized CouchDB that has two users and one sample course. The second way is more flexible but does involve more steps.
 
 ## Prerequisites
 
