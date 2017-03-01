@@ -1,5 +1,3 @@
-# Directory structure
-
 ## Top level
 
 * `assets` - static assets needed for web application
