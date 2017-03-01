@@ -15,7 +15,12 @@
 * `components` - General application components
 * `data` - Data schema and access 
 * `editors` - Editor implementations
-    * `document` - Top level document editors.  Things like a workbook page editor or a course editor.
-    * `content` - Content based sub-editors.  
+    * `document` - Top level document editors.  Each editor should exist in a subdirectory.
+        * `workbook` - Workbook page editor
+        * `course` - Course editor
+        * `common` - Common components and utilities
+    * `content` - Content based sub-editors. 
+        * `common` - Common components and utilities 
 * `reducers` - Redux reducer implementations. Each reducer should be defined in a subdirectory
 * `utils` - application wide utilities
+
