@@ -22,3 +22,6 @@
 * `reducers` - Redux reducer implementations. Each reducer should be defined in a subdirectory
 * `utils` - application wide utilities
 
+## `src` dependency graph
+
+[[https://github.com/Simon-Initiative/course-editor/blob/master/dependency.png|alt=dependencies]]
