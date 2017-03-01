@@ -24,4 +24,12 @@
 
 ## `src` dependency graph
 
+The following image depicts the dependencies that should be enforced within the code. The arrows indicate
+an allowed dependency between code in the various directories or components depicted.  For instance,
+the diagram illustrates that it is acceptable for code in directory `reducers` to depend on code in
+directory `actions`, but it is not acceptable for code in `editors/document` to depend or use code in `actions`.
+
+While not explicitly stated by the following diagram, the only code that should subscribe to global
+application Redux state is `Main.tsx` or code within the `components` directory. 
+
 [[https://github.com/Simon-Initiative/course-editor/blob/master/dependencies.png|alt=dependencies]]
