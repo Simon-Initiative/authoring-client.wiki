@@ -26,8 +26,9 @@
 
 The following image depicts the dependencies that should be enforced within the code. The arrows indicate
 an allowed dependency between code in the various directories or components depicted.  For instance,
-the diagram illustrates that it is acceptable for code in directory `reducers` to depend on code in
-directory `actions`, but it is not acceptable for code in `editors/document` to depend or use code in `actions`.
+the presence of the arrow between `reducers` and `actions` indicates that it is acceptable for code in
+`reducers` to use or depend on code in directory `actions`. With no arrow between them, it is not acceptable for 
+code in `editors/document` to depend on or use code in `data` - or vice versa.
 
 While not explicitly stated by the following diagram, the only code that should subscribe to global
 application Redux state is `Main.tsx` or code within the `components` directory. 
