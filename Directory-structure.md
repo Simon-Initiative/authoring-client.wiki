@@ -24,4 +24,4 @@
 
 ## `src` dependency graph
 
-[[https://github.com/Simon-Initiative/course-editor/blob/master/dependency.png|alt=dependencies]]
+[[https://github.com/Simon-Initiative/course-editor/blob/master/dependencies.png|alt=dependencies]]
