@@ -1,6 +1,6 @@
 ## Overview
 
-This page documents the approach used to facilitate the creation concrete editors.
+This page documents the approach used to facilitate the creation of concrete editors.
 
 ## Concepts and Definitions
 
