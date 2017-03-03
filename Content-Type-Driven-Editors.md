@@ -38,3 +38,14 @@ and can be found in `src/data/models.ts`.
 
 Content wrappers are immutable, type safe classes that provide access to the various content types. Similar to
 document model wrappers, these likely will be generated in the future.  
+
+### Editor registry
+
+Given a document retrieved from the backend, the `EditorManager` component determines which document editor to 
+display via lookup into the _editor registry_.  This registry, defined in `src/editors/document/registry.ts` and
+populated by the editor registrar in `src/editors/document/registrar.ts`, allows the course editor implementation
+to be completely data driven. As new content models are defined, new document editor implementations can be 
+implemented and then simply integrated into the system via inclusion in the editor registry. The registry allows
+not only the specification of which editor component to use for which document model, but also which
+persistence strategy and which document listening approach the `EditorManager` should use for that content model.
+
