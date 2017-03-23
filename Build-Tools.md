@@ -35,8 +35,9 @@ The `dev` task leverages webpack to accomplish bundling and compilation.  Webpac
 by parsing application source code to find and follow all `import` and `require` statements. As each dependent
 file is identified webpack checks it against a preconfigured (in webpack.dev.js) set of webpack file loaders. 
 These loaders instruct webpack what to do with each file type. TypeScript source files with extension `.ts`, for 
-instance, are configured to have the `ts-loader` loader and then the `babel` loader over them prior to bundling.
-This pipeline then essentially runs the file through the TypeScript and then the Babel compiler. 
+instance, are configured to have the `ts-loader` loader and then the `babel` loader run over them prior to 
+bundling. This defines a pipeline that essentially runs the file through the TypeScript and then the Babel 
+compiler. 
 
 After all resources have been identified and compiled, Webpack bundles them into one single file - `bundle.js`, 
 which is referenced from `index.html` via a static script include.
@@ -47,7 +48,7 @@ server, provided by the webpack tool, allows for hot code reloading.
 ## `gulp dist`
 
 The `dist` task is similar to `dev` except that it does not run the webpack dev server. It also uses a different
-configuration (`webpack.dist.js`) that allows production level settings like code minification to exist.
+configuration (`webpack.dist.js`) that allows us to apply production level settings (e.g. code minification).
 
 ## `gulp test`
 
