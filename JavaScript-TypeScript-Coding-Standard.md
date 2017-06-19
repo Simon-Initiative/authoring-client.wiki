@@ -19,9 +19,15 @@ Highlights of this coding standard include:
 ## TypeScript code
 
 TypeScript code should also conform to the AirBnb JavaScript coding standard, as well as adhere to the following
-conventions:
+additional conventions:
 
 * None yet
+
+### TSLint
+
+This git repository is set up to automatically run tslint against commits to ensure adherence to the stated coding
+standards.  In some rare cases it is necessary to bypass a specific tslint rule (notably in variable names of
+React functional components). Information about how to do that via comments can be found [here](https://palantir.github.io/tslint/usage/rule-flags/)
 
 ## React code
 
