@@ -6,14 +6,18 @@ The editor saves the active `ContentElement` currently selected when using the `
 ![Imgur](https://i.imgur.com/2zoMnj3.png)
 ![Imgur](https://i.imgur.com/KAUm1XB.png)
 
+2. Active Organization
 
-2. Organization-driven navigation
+The editor saves the most recently selected organization and sets it as active when a course is first opened.
+
+![Imgur](https://i.imgur.com/RjZZ9DY.png)
+
+3. Navigation sidebar settings
 
 The editor saves the current state of the lefthand organization navbar (`width` and `collapsed`). These preferences are local to the currently logged-in user.
 
 ![Imgur](https://i.imgur.com/aF5tFB7.png)
 
-
-3. Redux logging
+4. Redux logging
 
 We allow the use of an optional redux logger that if enabled will set the browser preference in local storage for `redux-logging` to true.
