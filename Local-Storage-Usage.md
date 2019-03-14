@@ -10,7 +10,7 @@ The editor saves the active `ContentElement` currently selected when using the `
 
 The editor saves the most recently selected organization and sets it as active when a course is first opened.
 
-![Imgur](https://i.imgur.com/RjZZ9DY.png)
+![Imgur](https://i.imgur.com/b2QDHGi.png)
 
 3. Navigation sidebar settings
 
