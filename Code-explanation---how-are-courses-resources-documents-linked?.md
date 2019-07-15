@@ -1,0 +1,1 @@
+![Course Document Resource ID usage](https://user-images.githubusercontent.com/16868015/61248570-5b5b9a00-a721-11e9-9a74-4be9c9f801f8.png)
